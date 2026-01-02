@@ -1,0 +1,41 @@
+{
+  "name": "back-lib",
+  "version": "1.0.0",
+  "description": "",
+  "main": "tsx src/server.ts",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "tsx watch src/server.ts --exclude ./prisma --exclude ./node_modules --allowImportingTsExtensions",
+    "build": "tsc -p tsconfig.json --outDir dist",
+    "start": "node dist/server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.24.0",
+  "devDependencies": {
+    "@types/humps": "^2.0.6",
+    "@types/node": "^24.10.1",
+    "@types/pg": "^8.15.6",
+    "fastify-plugin": "^5.1.0",
+    "prisma": "^7.0.1",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "@fastify/cors": "^11.1.0",
+    "@fastify/swagger": "^9.6.1",
+    "@fastify/swagger-ui": "^5.2.3",
+    "@formatjs/intl-getcanonicallocales": "^2.5.6",
+    "@prisma/adapter-pg": "^7.0.1",
+    "@prisma/client": "^7.0.1",
+    "dayjs": "^1.11.19",
+    "dotenv": "^17.2.3",
+    "fastify": "^5.6.2",
+    "fastify-type-provider-zod": "^6.1.0",
+    "humps": "^2.0.1",
+    "lodash": "^4.17.21",
+    "pg": "^8.16.3",
+    "zod": "^4.1.13"
+  }
+}
